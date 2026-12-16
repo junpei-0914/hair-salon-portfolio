@@ -292,6 +292,31 @@ header{
     opacity: 0.7;
 }
 
+.cut-model{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    padding: 30px 0;
+    color: #343434;
+}
+
+.cut-model h3{
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 0.08em;
+    font-weight: 350;
+}
+
+.model-list{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    position: relative;
+}
+
+
+
 .map{
     width: 100%;
     height: 90vh;
